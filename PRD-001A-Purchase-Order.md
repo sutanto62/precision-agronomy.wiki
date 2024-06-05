@@ -18,7 +18,7 @@ This document outlines the product requirements for a new Purchase Order (PO) sy
 # Functional Requirements
 
 ## Product Creation:
-1. Buyers can create new [[purchase orders]] with ease.
+1. Buyers can create new [[purchase orders|PurchaseOrderData]] with ease.
 2. System should auto-populate frequently ordered items and their details.
 3. Ability to upload product specifications and images.
 
