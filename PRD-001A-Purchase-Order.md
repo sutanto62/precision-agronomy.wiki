@@ -4,7 +4,7 @@ This document outlines the product requirements for a new Purchase Order (PO) sy
 
 # Business Needs
 
-1. Reduce manual data entry and errors in purchase orders.
+1. Reduce manual data entry and errors in [[purchase orders|PurchaseOrderData]].
 2. Improve communication and transparency between buyers and suppliers.
 3. Track order status and delivery information in real-time.
 4. Enhance inventory management through better forecasting and ordering.
