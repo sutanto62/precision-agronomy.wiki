@@ -18,8 +18,8 @@ This document outlines the product requirements for a new Purchase Order (PO) sy
 # Functional Requirements
 
 ## Product Creation:
-1. Buyers can create new [[purchase orders|PurchaseOrderData]] with ease.
-   - Purchase order detailed specification.
+1. Buyers [can create new purchase order](https://github.com/users/sutanto62/projects/4/views/1?pane=issue&itemId=66118613)  with ease .
+   - Purchase order detailed [[data|PurchaseOrderData]].
      - PO date should not back dated. 
      - Backdated PO should follow approval.
      - PO contains order item that mention product, quantity, unit of measurement, price (based on costing strategy), ...
