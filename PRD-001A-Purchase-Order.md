@@ -19,6 +19,10 @@ This document outlines the product requirements for a new Purchase Order (PO) sy
 
 ## Product Creation:
 1. Buyers can create new [[purchase orders|PurchaseOrderData]] with ease.
+1.1. Purchase order detailed specification.
+1.1.1. PO date should not back dated. 
+1.1.2. Backdated PO should follow approval.
+1.1.3. PO contains order item that mention product, quantity, unit of measurement, price (based on costing strategy), ...
 2. System should auto-populate frequently ordered items and their details.
 3. Ability to upload product specifications and images.
 
